@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【購入者特典】家づくりで1,000万円損しないための判断基準すべて｜福永義正</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    :root {
+      --primary: #2c5f2d;
+      --primary-light: #e8f0e8;
+      --accent: #c4a35a;
+      --text: #333333;
+      --text-light: #666666;
+      --bg: #fafaf7;
+      --white: #ffffff;
+      --border: #e0ddd5;
+      --shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== ヘッダー ===== */
+    .header {
+      background: linear-gradient(135deg, var(--primary) 0%, #1a3d1a 100%);
+      color: var(--white);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .header__badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 16px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      letter-spacing: 0.05em;
+    }
+    .header__title {
+      font-size: clamp(20px, 5vw, 28px);
+      font-weight: 700;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .header__subtitle {
+      font-size: 14px;
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+    /* ===== メイン ===== */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    /* ===== ごあいさつ ===== */
+    .intro {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 28px 24px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow);
+      border-left: 4px solid var(--primary);
+    }
+    .intro p {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .intro p:last-child { margin-bottom: 0; }
+    .intro .name {
+      text-align: right;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 16px;
+    }
+
+    /* ===== 特典カード ===== */
+    .benefit {
+      background: var(--white);
+      border-radius: 12px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .benefit:hover { transform: translateY(-2px); }
+
+    .benefit__header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 24px 0;
+    }
+    .benefit__number {
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      background: var(--primary);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .benefit__meta {
+      flex: 1;
+    }
+    .benefit__title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .benefit__format {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 2px 10px;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+
+    .benefit__body {
+      padding: 16px 24px;
+    }
+    .benefit__desc {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 16px;
+    }
+
+    .benefit__howto {
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .benefit__howto-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .benefit__howto ol {
+      padding-left: 20px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .benefit__howto li {
+      margin-bottom: 6px;
+    }
+    .benefit__howto li:last-child { margin-bottom: 0; }
+
+    .benefit__note {
+      font-size: 13px;
+      color: var(--text-light);
+      background: #fff8e8;
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    .benefit__download {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: 8px;
+      transition: background 0.2s;
+      letter-spacing: 0.03em;
+    }
+    .benefit__download:hover {
+      background: #1e4a1f;
+    }
+    .benefit__download--disabled {
+      background: #ccc;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    /* ===== 注意事項 ===== */
+    .notice {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 8px;
+      box-shadow: var(--shadow);
+    }
+    .notice__title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    .notice ul {
+      padding-left: 20px;
+      font-size: 14px;
+      color: var(--text-light);
+    }
+    .notice li {
+      margin-bottom: 8px;
+    }
+
+    /* ===== フッター ===== */
+    .footer {
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+    .footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header__badge">購入者限定ページ</div>
+    <h1 class="header__title">家づくりで1,000万円損しないための<br>判断基準すべて<br>── 購入者特典 ──</h1>
+    <p class="header__subtitle">福永義正｜株式会社ハウスインフォ 代表取締役<br>一般社団法人建築家ネットワーク・ナビ 代表理事</p>
+  </header>
+
+  <main class="container">
+
+    <!-- ごあいさつ -->
+    <section class="intro">
+      <p>記事のご購入、ありがとうございます。</p>
+      <p>ここでは購入者特典として<strong>5つのツール</strong>をダウンロードいただけます。<br>
+        それぞれの使い方を説明していますので、家づくりの各ステップでご活用ください。</p>
+      <p>特典はすべて<strong>私が実務で使っているツールをベース</strong>にしています。<br>
+        「読む」だけでなく「手を動かす」ことで、判断基準が自分のものになります。</p>
+      <p class="name">福永義正<br>株式会社ハウスインフォ 代表取締役<br>一般社団法人建築家ネットワーク・ナビ 代表理事</p>
+    </section>
+
+    <!-- ===== 特典① ===== -->
+    <article class="benefit">
+      <div class="benefit__header">
+        <div class="benefit__number">1</div>
+        <div class="benefit__meta">
+          <div class="benefit__title">住宅予算セルフチェックシート</div>
+          <span class="benefit__format">Excel（.xlsx）</span>
+        </div>
+      </div>
+      <div class="benefit__body">
+        <p class="benefit__desc">
+          年収・家族構成・教育費・老後資金から「無理なく返せる住宅予算」を自動計算できるシートです。<br>
+          数字を入力するだけで、ライフプランの全体像が一目で分かります。
+        </p>
+        <div class="benefit__howto">
+          <div class="benefit__howto-title">使い方（3シート構成）</div>
+          <ol>
+            <li><strong>シート1「基本情報」</strong>：世帯年収・家族構成・現在の貯蓄額・月々の生活費を入力</li>
+            <li><strong>シート2「ライフプラン」</strong>：教育費・老後資金・車の買い替えなど将来の大きな支出を入力</li>
+            <li><strong>シート3「住宅予算」</strong>：自動計算で「無理のない借入額」「月々の返済額」「総予算の目安」が表示されます</li>
+          </ol>
+        </div>
+        <div class="benefit__note">
+          <strong>ポイント：</strong>「借りられる額」ではなく「返せる額」から逆算しています。記事の第5章と合わせてお使いください。
+        </div>
+        <a href="https://sub.a-netnavi.jp/notepresent/specialoffer1.xlsx" class="benefit__download" download>ダウンロードする（Excel）</a>
+      </div>
+    </article>
+
+    <!-- ===== 特典② ===== -->
+    <article class="benefit">
+      <div class="benefit__header">
+        <div class="benefit__number">2</div>
+        <div class="benefit__meta">
+          <div class="benefit__title">間取り判断チェックリスト</div>
+          <span class="benefit__format">PDF</span>
+        </div>
+      </div>
+      <div class="benefit__body">
+        <p class="benefit__desc">
+          記事の第7章でお伝えしたチェックリストを、印刷して使えるPDFにまとめました。<br>
+          設計打ち合わせや間取り確認の際に手元に置いてお使いください。
+        </p>
+        <div class="benefit__howto">
+          <div class="benefit__howto-title">3つのリストを収録</div>
+          <ol>
+            <li><strong>設計打ち合わせ前の10の質問</strong>：打ち合わせに入る前に、家族で話し合っておくべき項目</li>
+            <li><strong>間取り図チェック7つのポイント</strong>：間取り図を受け取ったとき、プロが確認する視点</li>
+            <li><strong>見積もりで見落としやすい5項目</strong>：予算オーバーを防ぐための確認事項</li>
+          </ol>
+        </div>
+        <div class="benefit__note">
+          <strong>ポイント：</strong>A4で印刷して打ち合わせに持参するのがおすすめです。設計士への質問にそのまま使えます。
+        </div>
+        <a href="https://sub.a-netnavi.jp/notepresent/specialoffer2.pdf" class="benefit__download" download>ダウンロードする（PDF）</a>
+      </div>
+    </article>
+
+    <!-- ===== 特典③ ===== -->
+    <article class="benefit">
+      <div class="benefit__header">
+        <div class="benefit__number">3</div>
+        <div class="benefit__meta">
+          <div class="benefit__title">「家づくりの判断基準」要約カード</div>
+          <span class="benefit__format">PDF（A4・1枚）</span>
+        </div>
+      </div>
+      <div class="benefit__body">
+        <p class="benefit__desc">
+          この記事全体のエッセンスをA4サイズ1枚に凝縮した要約カードです。<br>
+          冷蔵庫やデスクに貼って、いつでも判断基準を確認できます。
+        </p>
+        <div class="benefit__howto">
+          <div class="benefit__howto-title">使い方</div>
+          <ol>
+            <li>A4サイズで印刷する（カラー推奨）</li>
+            <li>冷蔵庫・デスク・家づくりノートなど、目に入る場所に貼る</li>
+            <li>展示場訪問時やハウスメーカー比較時に「自分たちの判断基準」として振り返る</li>
+          </ol>
+        </div>
+        <div class="benefit__note">
+          <strong>ポイント：</strong>記事を何度も読み返す時間がない方も、この1枚があれば大事な視点を見失いません。
+        </div>
+        <a href="https://sub.a-netnavi.jp/notepresent/specialoffer3.pdf" class="benefit__download" download>ダウンロードする（PDF）</a>
+      </div>
+    </article>
+
+    <!-- ===== 特典④ ===== -->
+    <article class="benefit">
+      <div class="benefit__header">
+        <div class="benefit__number">4</div>
+        <div class="benefit__meta">
+          <div class="benefit__title">家づくり生活チェックシート</div>
+          <span class="benefit__format">Excel（.xlsx）</span>
+        </div>
+      </div>
+      <div class="benefit__body">
+        <p class="benefit__desc">
+          プロが実際の現場で使っているヒアリングツールをテンプレート化したものです。<br>
+          設計打ち合わせ前にこのシートを埋めておくと、打ち合わせの質が劇的に変わります。
+        </p>
+        <div class="benefit__howto">
+          <div class="benefit__howto-title">使い方（5シート構成・4ステップ）</div>
+          <ol>
+            <li><strong>ステップ1「生活スタイル」</strong>：起床・就寝時間、在宅勤務の有無、来客頻度など現在の暮らし方を記入</li>
+            <li><strong>ステップ2「部屋別の要望」</strong>：各部屋に対する「やりたいこと」「絶対に欲しいもの」を書き出す</li>
+            <li><strong>ステップ3「現在の不満点」</strong>：今の住まいで困っていること・ストレスを洗い出す</li>
+            <li><strong>ステップ4「家具リスト」</strong>：持ち込みたい家具のサイズ一覧を記入（設計の寸法に直結します）</li>
+          </ol>
+        </div>
+        <div class="benefit__note">
+          <strong>ポイント：</strong>設計士は「お客さまの暮らし」が分からないと良い間取りを描けません。このシートがあると設計士から「すごく助かります」と言われるはずです。
+        </div>
+        <a href="https://sub.a-netnavi.jp/notepresent/specialoffer4.xlsx" class="benefit__download" download>ダウンロードする（Excel）</a>
+      </div>
+    </article>
+
+    <!-- ===== 特典⑤ ===== -->
+    <article class="benefit">
+      <div class="benefit__header">
+        <div class="benefit__number">5</div>
+        <div class="benefit__meta">
+          <div class="benefit__title">総予算計画書テンプレート</div>
+          <span class="benefit__format">Excel（.xlsx）</span>
+        </div>
+      </div>
+      <div class="benefit__body">
+        <p class="benefit__desc">
+          建物本体から付帯工事・諸費用・土地代金・税金まで、家づくりにかかる全費用を7カテゴリーで網羅した予算管理シートです。<br>
+          消費税・小計・合計は自動計算。支払い計画表（スケジュール）付き。
+        </p>
+        <div class="benefit__howto">
+          <div class="benefit__howto-title">使い方（2シート構成）</div>
+          <ol>
+            <li><strong>シート1「総予算計画書」</strong>：見積もりを受け取ったら、7カテゴリー（建物本体・付帯工事・外構・設計料・諸費用・土地・税金）に分けて金額を入力 → 総額が自動計算されます</li>
+            <li><strong>シート2「支払い計画表」</strong>：契約金・着工金・中間金・完成引渡し金のタイミングと金額を記入 → 「いつ、いくら必要か」が一目で分かります</li>
+          </ol>
+        </div>
+        <div class="benefit__note">
+          <strong>ポイント：</strong>「見積もりに含まれていないもの」を見逃さないためのシートです。記事の第5章で解説した「見積もりをもらったら必ず聞くべき質問」と合わせてお使いください。
+        </div>
+        <a href="https://sub.a-netnavi.jp/notepresent/specialoffer5.xlsx" class="benefit__download" download>ダウンロードする（Excel）</a>
+      </div>
+    </article>
+
+    <!-- ===== 注意事項 ===== -->
+    <section class="notice">
+      <h2 class="notice__title">ご利用にあたって</h2>
+      <ul>
+        <li>特典ファイルは<strong>購入者ご本人のみ</strong>ご利用いただけます。第三者への配布・転売はお断りしています。</li>
+        <li>Excelファイルは<strong>Microsoft Excel</strong>または<strong>Googleスプレッドシート</strong>で開けます。スマートフォンの場合はGoogleスプレッドシートアプリがおすすめです。</li>
+        <li>PDFファイルはブラウザまたはPDFリーダーで閲覧できます。A4で印刷してお使いください。</li>
+        <li>ファイルの内容は家づくりの一般的な判断基準を示すものであり、個別の設計・資金計画のアドバイスではありません。</li>
+        <li>ダウンロードや内容についてご不明な点があれば、noteのメッセージ機能からお気軽にお問い合わせください。</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <p>&copy; 2025 福永義正｜株式会社ハウスインフォ／一般社団法人建築家ネットワーク・ナビ</p>
+    <p style="margin-top: 8px;"><a href="https://note.com/" target="_blank">noteの記事に戻る</a></p>
+  </footer>
+
+</body>
+</html>
